@@ -1,0 +1,116 @@
+body{
+    background: #111;
+    color:white;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card{
+    width: 300px;
+    height: 200px;
+    background: #222;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.card hover{
+    background: #444;
+}
+img{
+    width: 120px;
+    height: 170px;
+    border-radius: 20px;
+}
+h3{
+    margin-left: 30px;
+font-size: 30px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+p{
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    flex-direction: row;
+    overflow-x: auto;
+}
+.card :hover{
+    transform: scale(1.06);
+    color:blueviolet;
+    transition: transform 1s ease, box-shadow 1s ease;
+    transition: transform 1s ease, filter 1s ease;
+}
+button{
+    background-color: #444;
+    border-radius: 8px;
+}
+
+/* Только для кнопки Lost Cherry */
+.lostcherry-btn {
+  background-color: #ee4e71;   /* новый цвет */
+  color: white;
+  border-radius: 10px;
+  transition: all 1s ease;
+}
+
+.lostcherry-btn:hover {
+  background-color: #ee4e71;
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.vanillasex-btn{
+    background-color: burlywood;
+    color: white;
+    border-radius: 10px;
+    transition: all 1s ease;
+}
+.vanillasex-btn:hover{
+    background-color: burlywood;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.neroli-btn{
+    background-color: rgb(2, 83, 83);
+    color: white;
+    border-radius: 10px;
+    transition: all 1s ease;
+}
+.neroli-btn:hover{
+    background-color:  rgb(2, 83, 83);
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+/* Горизонтальный скролл для карточек */
+.container {
+  display: flex;          /* выстраиваем карточки в ряд */
+  overflow-x: auto;       /* включаем горизонтальный скролл */
+  scroll-behavior: smooth; /* плавная прокрутка */
+  gap: 10px;              /* отступы между карточками */
+  padding: 10px;
+  -webkit-overflow-scrolling: touch; /* для плавности на iOS */
+}
+
+
+
+.container::-webkit-scrollbar {
+  height: 8px;           /* высота горизонтального скролла */
+}
+
+.container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+
+
+
+
+
+
